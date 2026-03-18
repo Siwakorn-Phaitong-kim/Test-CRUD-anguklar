@@ -1,0 +1,13 @@
+{
+  "employees": [
+    {
+      "id": "9d15",
+      "name": "Siwakorn"
+    },
+    {
+      "id": "63fd",
+      "name": "Siwakorn Phaitong"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

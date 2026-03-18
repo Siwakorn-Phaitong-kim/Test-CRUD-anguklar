@@ -1,0 +1,7 @@
+<h2>{{ id ? 'Edit' : 'Add' }}</h2>
+
+<input [(ngModel)]="employees.name" placeholder="Name">
+
+<button (click)="save()">Save</button>
+
+<button (click)="back()">Cancel</button>

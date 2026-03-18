@@ -1,0 +1,9 @@
+<button (click)="add()">Add Employees</button>
+
+<div *ngFor="let emp of employees">
+    {{emp.name}}
+
+    <button (click)="edit(emp.id)">Edit</button>
+    <button (click)="delete(emp.id)">Delete</button>
+    
+</div>
