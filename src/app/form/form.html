@@ -1,7 +1,19 @@
-<h2>{{ id ? 'Edit' : 'Add' }}</h2>
+<div class="container mt-5">
+  <div class="card shadow-sm">
+    <div class="card-body">
+      <h2 class="card-title text-center mb-4">{{ id ? 'Edit Employee' : 'Add Employee' }}</h2>
 
-<input [(ngModel)]="employees.name" placeholder="Name">
+      <form (ngSubmit)="save()">
+        <div class="mb-3">
+          <label for="employeeName" class="form-label">Name</label>
+          <input id="employeeName" type="text" class="form-control" [(ngModel)]="employees.name" name="name" placeholder="Enter employee name" required>
+        </div>
 
-<button (click)="save()">Save</button>
-
-<button (click)="back()">Cancel</button>
+        <div class="d-flex justify-content-between">
+          <button type="submit" class="btn btn-success">Save</button>
+          <button type="button" class="btn btn-secondary" (click)="back()">Cancel</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</div>

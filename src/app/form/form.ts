@@ -3,7 +3,6 @@ import { FormsModule } from '@angular/forms';
 import { Component, OnInit } from '@angular/core';
 import { ActivatedRoute, Router } from '@angular/router';
 import { Api } from '../service/api';
-import { routes } from '../app.routes';
 @Component({
   selector: 'app-form',
   standalone: true,
