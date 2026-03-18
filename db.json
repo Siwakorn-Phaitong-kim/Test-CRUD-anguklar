@@ -1,10 +1,6 @@
 {
   "employees": [
     {
-      "id": "9d15",
-      "name": "Siwakorn"
-    },
-    {
       "id": "63fd",
       "name": "Siwakorn Phaitong"
     },
@@ -27,6 +23,14 @@
     {
       "id": "129c",
       "name": "Sk"
+    },
+    {
+      "id": "1707",
+      "name": "s"
+    },
+    {
+      "id": "10f6",
+      "name": "Q"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"

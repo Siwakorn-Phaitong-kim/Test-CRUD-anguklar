@@ -31,16 +31,20 @@ export class Form implements OnInit{
   }
 
   save() {
-    if (this.id) {
-      this.api.update(this.id, this.employees).subscribe(() => {
-        this.router.navigate(['/'])
+  if (this.id) {
+    this.api.update(this.id, this.employees).subscribe(() => {
+      this.router.navigateByUrl('/', { skipLocationChange: false }).then(() => {
+        window.location.reload(); 
       });
-    }else {
-      this.api.create(this.employees).subscribe(() => {
-        this.router.navigate(['/']);
+    });
+  } else {
+    this.api.create(this.employees).subscribe(() => {
+      this.router.navigateByUrl('/', { skipLocationChange: false }).then(() => {
+        window.location.reload();
       });
-    }
+    });
   }
+}
 
 
 
